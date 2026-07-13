@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --gold: #c6a15b;
+}
+
+body {
+  background: #14120f;
+  color: #f2ece1;
+}
+
+.font-display {
+  font-family: 'Fraunces', serif;
+}
+
+.gold-text {
+  color: var(--gold);
+}
+
+.btn-gold {
+  background: var(--gold);
+  color: #14120f;
+}
+.btn-gold:hover {
+  background: #d6b372;
+}
+
+.btn-outline {
+  border: 1px solid var(--gold);
+  color: var(--gold);
+}
+.btn-outline:hover {
+  background: rgba(198, 161, 91, 0.08);
+}
+
+.hairline {
+  border-color: rgba(198, 161, 91, 0.18);
+}
