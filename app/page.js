@@ -1,5 +1,6 @@
 import Navbar from '../components/Navbar';
 import PropertyCard from '../components/PropertyCard';
+import ListingsSection from '../components/ListingsSection';
 import { properties } from '../data/properties';
 
 export default function HomePage() {
@@ -57,11 +58,7 @@ export default function HomePage() {
       <section id="listings" className="max-w-7xl mx-auto px-5 md:px-8 py-20">
         <p className="text-sm mb-2 gold-text italic">المعروض حاليا</p>
         <h2 className="font-display text-3xl md:text-4xl mb-10">كل العقارات</h2>
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {properties.map((p) => (
-            <PropertyCard key={p.id} p={p} />
-          ))}
-        </div>
+        <ListingsSection properties={properties} />
       </section>
 
       {/* CONTACT */}

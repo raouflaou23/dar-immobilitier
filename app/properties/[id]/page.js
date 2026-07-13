@@ -1,4 +1,5 @@
 import Navbar from '../../../components/Navbar';
+import Gallery from '../../../components/Gallery';
 import { properties, getProperty } from '../../../data/properties';
 import { notFound } from 'next/navigation';
 
@@ -20,7 +21,7 @@ export default function PropertyPage({ params }) {
     <main>
       <Navbar />
       <div className="pt-28 max-w-3xl mx-auto px-5 md:px-8 pb-20">
-        <img src={p.images[0]} alt={p.title} className="w-full h-72 object-cover rounded-2xl mb-6" />
+        <Gallery images={p.images} title={p.title} />
         <p className="text-sm gold-text italic mb-2">{p.type === 'sale' ? 'للبيع' : 'للكراء'}</p>
         <h1 className="font-display text-3xl mb-2">{p.title}</h1>
         <p className="gold-text text-xl mb-6">{priceFmt(p.price)} دج</p>
